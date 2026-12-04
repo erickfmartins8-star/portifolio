@@ -1,0 +1,324 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f5fa;
+    color: #171717;
+}
+
+/* MENU */
+
+header {
+    background: #15151c;
+    color: white;
+    height: 65px;
+    padding: 0 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.logo span,
+span {
+    color: #9333ea;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.ativo {
+    color: #a855f7;
+}
+
+/* INÍCIO */
+
+.inicio {
+    min-height: 300px;
+    background: #15151c;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 12%;
+}
+
+.apresentacao h3 {
+    font-size: 21px;
+    color: #d1d1dc;
+}
+
+.apresentacao h1 {
+    font-size: 48px;
+    font-weight: 800;
+}
+
+.apresentacao h1 span {
+    color: #9333ea;
+}
+
+.apresentacao h2 {
+    font-size: 21px;
+    color: #c4c4d0;
+    margin-bottom: 12px;
+}
+
+.apresentacao p {
+    max-width: 400px;
+    color: #d1d1dc;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.botao {
+    display: inline-block;
+    background: linear-gradient(90deg, #7c3aed, #a855f7);
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #9333ea;
+}
+
+.icone-codigo {
+    width: 180px;
+    height: 180px;
+    border: 5px solid #9333ea;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icone-codigo i {
+    width: 75px;
+    height: 75px;
+    color: white;
+    stroke-width: 2;
+}
+
+/* HABILIDADES */
+
+.habilidades {
+    background: white;
+    text-align: center;
+    padding: 25px 10%;
+}
+
+.habilidades h2,
+.projetos h2,
+footer h2 {
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+.lista-habilidades {
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+    flex-wrap: wrap;
+}
+
+.habilidade {
+    transition: 0.3s;
+}
+
+.habilidade:hover {
+    transform: translateY(-8px);
+}
+
+.habilidade i {
+    width: 45px;
+    height: 45px;
+    color: #9333ea;
+    stroke-width: 1.8;
+}
+
+.habilidade p {
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+/* PROJETOS */
+
+.projetos {
+    background: white;
+    padding: 30px 9%;
+    text-align: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #dedee8;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px #00000012;
+}
+
+.card-icone {
+    min-width: 65px;
+    height: 65px;
+    background: #f0e9ff;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-icone i {
+    width: 35px;
+    height: 35px;
+    color: #9333ea;
+}
+
+.card h3 {
+    margin-bottom: 5px;
+}
+
+.card p {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.card a {
+    color: #9333ea;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* CONTATO */
+
+footer {
+    background: #eeeef5;
+    text-align: center;
+    padding: 20px;
+}
+
+.redes {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 20px;
+}
+
+.redes a {
+    color: #171717;
+    transition: 0.3s;
+}
+
+.redes a:hover {
+    color: #9333ea;
+    transform: translateY(-5px);
+}
+
+.redes i {
+    width: 28px;
+    height: 28px;
+}
+
+footer p {
+    font-size: 12px;
+    color: #777;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 700px) {
+
+    header {
+        height: auto;
+        padding: 18px 5%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 13px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .inicio {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+        padding: 45px 7%;
+    }
+
+    .apresentacao h1 {
+        font-size: 36px;
+    }
+
+    .apresentacao p {
+        font-size: 14px;
+    }
+
+    .icone-codigo {
+        width: 130px;
+        height: 130px;
+    }
+
+    .icone-codigo i {
+        width: 55px;
+        height: 55px;
+    }
+
+    .lista-habilidades {
+        gap: 35px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 15px;
+    }
+}
